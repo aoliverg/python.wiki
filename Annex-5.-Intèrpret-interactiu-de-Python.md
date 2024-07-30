@@ -1,0 +1,1 @@
+En aquest [vídeo](https://youtu.be/QCc5hy9GRtc) s'explica com accedir i quina utilitat pot tenir l'intèrpret interactiu de Python.
