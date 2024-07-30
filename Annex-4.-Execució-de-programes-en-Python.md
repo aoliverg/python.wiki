@@ -1,0 +1,1 @@
+Aquest [vídeo](https://youtu.be/Xk05uGcw6nU) us mostra com executar programes de Python.
