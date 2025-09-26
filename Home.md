@@ -1,6 +1,6 @@
 ## En català
 
-(In Catalan)
+
 
 [1. Introducció](https://github.com/aoliverg/python/wiki/1.-Introducci%C3%B3)
 
