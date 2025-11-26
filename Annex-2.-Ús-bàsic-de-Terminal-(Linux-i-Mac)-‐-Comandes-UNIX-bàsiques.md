@@ -86,7 +86,7 @@ que esborra l'arxiu copia.txt
 
 En Unix es poden fer servir els comodins (són els mateixos que en MS-DOS):
 
-* * (asterisc): que significa tot (un o més caràcters)
+* \* (asterisc): que significa tot (un o més caràcters)
 * ? (interrogant): que significa qualsevol caràcter
 
 Per exemple:
