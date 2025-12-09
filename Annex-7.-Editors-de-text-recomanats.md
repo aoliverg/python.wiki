@@ -4,12 +4,14 @@ Cal evitar l'ús d'editors de text massa senzill, i especialment no fer servir e
 
 Per a Windows:
 
-Notepad++ ([https://notepad-plus-plus.org/](https://www.google.com/url?q=https%3A%2F%2Fnotepad-plus-plus.org%2F&sa=D&sntz=1&usg=AFQjCNEFrzcm8X4t0MSSgh6RDL9IHvNNtA))
-Geany ([https://www.geany.org](https://www.google.com/url?q=https%3A%2F%2Fwww.geany.org%2F&sa=D&sntz=1&usg=AFQjCNEb4tTVUIIwIOETiWWDNZwlvjx3KQ))
+* Notepad++ ([https://notepad-plus-plus.org/](https://www.google.com/url?q=https%3A%2F%2Fnotepad-plus-plus.org%2F&sa=D&sntz=1&usg=AFQjCNEFrzcm8X4t0MSSgh6RDL9IHvNNtA))
+* Geany ([https://www.geany.org](https://www.google.com/url?q=https%3A%2F%2Fwww.geany.org%2F&sa=D&sntz=1&usg=AFQjCNEb4tTVUIIwIOETiWWDNZwlvjx3KQ))
+
 Per a Linux:
 
-Geany ([https://www.geany.org](https://www.google.com/url?q=https%3A%2F%2Fwww.geany.org%2F&sa=D&sntz=1&usg=AFQjCNEb4tTVUIIwIOETiWWDNZwlvjx3KQ))
+*Geany ([https://www.geany.org](https://www.google.com/url?q=https%3A%2F%2Fwww.geany.org%2F&sa=D&sntz=1&usg=AFQjCNEb4tTVUIIwIOETiWWDNZwlvjx3KQ))
+
 Per a Mac:
 
-L'editor que ve per defecte, l'Edit, és una bona opció.
+* L'editor que ve per defecte, l'Edit, és una bona opció.
 Geany ([https://www.geany.org](https://www.google.com/url?q=https%3A%2F%2Fwww.geany.org%2F&sa=D&sntz=1&usg=AFQjCNEb4tTVUIIwIOETiWWDNZwlvjx3KQ))
