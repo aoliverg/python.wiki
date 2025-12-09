@@ -4,12 +4,14 @@ Se tiene que evitar el uso de editores de texo demasiado sencillos y especiament
 
 Para Windows:
 
-Notepad++ ([https://notepad-plus-plus.org/](https://www.google.com/url?q=https%3A%2F%2Fnotepad-plus-plus.org%2F&sa=D&sntz=1&usg=AFQjCNEFrzcm8X4t0MSSgh6RDL9IHvNNtA))
-Geany ([https://www.geany.org](https://www.google.com/url?q=https%3A%2F%2Fwww.geany.org%2F&sa=D&sntz=1&usg=AFQjCNEb4tTVUIIwIOETiWWDNZwlvjx3KQ))
+* Notepad++ ([https://notepad-plus-plus.org/](https://www.google.com/url?q=https%3A%2F%2Fnotepad-plus-plus.org%2F&sa=D&sntz=1&usg=AFQjCNEFrzcm8X4t0MSSgh6RDL9IHvNNtA))
+* Geany ([https://www.geany.org](https://www.google.com/url?q=https%3A%2F%2Fwww.geany.org%2F&sa=D&sntz=1&usg=AFQjCNEb4tTVUIIwIOETiWWDNZwlvjx3KQ))
+
 Para Linux:
 
-Geany ([https://www.geany.org](https://www.google.com/url?q=https%3A%2F%2Fwww.geany.org%2F&sa=D&sntz=1&usg=AFQjCNEb4tTVUIIwIOETiWWDNZwlvjx3KQ))
+* Geany ([https://www.geany.org](https://www.google.com/url?q=https%3A%2F%2Fwww.geany.org%2F&sa=D&sntz=1&usg=AFQjCNEb4tTVUIIwIOETiWWDNZwlvjx3KQ))
+
 Para Mac:
 
-El editor que viene por defecto, el Edit, es una buena opción.
-Geany ([https://www.geany.org](https://www.google.com/url?q=https%3A%2F%2Fwww.geany.org%2F&sa=D&sntz=1&usg=AFQjCNEb4tTVUIIwIOETiWWDNZwlvjx3KQ))
+* El editor que viene por defecto, el Edit, es una buena opción.
+* Geany ([https://www.geany.org](https://www.google.com/url?q=https%3A%2F%2Fwww.geany.org%2F&sa=D&sntz=1&usg=AFQjCNEb4tTVUIIwIOETiWWDNZwlvjx3KQ))
