@@ -1,4 +1,4 @@
-##Introducción
+## Introducción
 
 En este anexo presentamos los comandos básicos de MS-DOS que son necesarios conocer si pretendemos ejecutar algún programa o script bajo línea de comandos. Este anexo se puede considerar una guía básica de supervivencia de MS-DOS. El uso de Símbolo de sistema es muy similar al de Terminal de Linux o Mac, pero algunas instrucciones son diferentes.
 
