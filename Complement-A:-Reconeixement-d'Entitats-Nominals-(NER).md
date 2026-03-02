@@ -45,4 +45,8 @@ Path("ner_visualitzacio.html").write_text(html, encoding="utf-8")
 print("\nS'ha generat 'ner_visualitzacio.html'. Obre'l per veure les entitats amb colors!")
 ```
 
-<img width="1674" height="165" alt="image" src="https://github.com/user-attachments/assets/0dabbad4-89d2-4ec6-bdf5-dd88064047de" />
+Si obres l'arxiu html generat (ner_visualitzacio.html) veuràs una cosa com la següent.
+
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/0dabbad4-89d2-4ec6-bdf5-dd88064047de" />
+
+
