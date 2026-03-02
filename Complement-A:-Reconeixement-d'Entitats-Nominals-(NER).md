@@ -1,5 +1,7 @@
 El NER és la tecnologia que permet a l'ordinador identificar i classificar paraules que es refereixen a entitats del món real. No només sap que una paraula és un "nom propi", sinó que sap si és una persona, una organització, un lloc o fins i tot una data o una quantitat de diners.
-Com funciona a l'spaCy?
+
+
+## NER a spaCy
 
 L'spaCy utilitza un model estadístic per predir les entitats. Aquestes es guarden a l'atribut doc.ents. Cada entitat té:
 
@@ -49,4 +51,68 @@ Si obres l'arxiu html generat (ner_visualitzacio.html) veuràs una cosa com la s
 
 <img width="75%" alt="image" src="https://github.com/user-attachments/assets/0dabbad4-89d2-4ec6-bdf5-dd88064047de" />
 
+## Personalització de NER
 
+De vegades, el model estàndard de l'spaCy no detecta paraules molt específiques (com argot, noms de productes d'una empresa o termes tècnics) o volem crear categories que no existeixen (com FRUITA o ASSIGNATURA).
+
+Per fer-ho, utilitzem l'EntityRuler, que ens permet definir patrons personalitzats.
+
+* Afegir paraules a categories existents. Si l'spaCy no detecta que "La Grossa" és una organització o un esdeveniment, li podem dir explícitament.
+2. Inventar categories noves. Podem crear etiquetes pròpies. Per exemple, en un entorn educatiu, podríem voler detectar codis de cursos o noms d'assignatures.
+
+En aquest programa (programa-12.16-cat.py), ens inventarem la categoria PLAT per detectar gastronomia catalana que el model normal no coneix.
+
+```
+import spacy
+from spacy import displacy
+from pathlib import Path
+
+# 1. Carreguem el model normal
+nlp = spacy.load('ca_core_news_md')
+
+# 2. Creem el component EntityRuler i l'afegim ABANS del NER estadístic
+# Això fa que les nostres regles tinguin prioritat
+ruler = nlp.add_pipe("entity_ruler", before="ner")
+
+# 3. Definim els nostres patrons personalitzats
+patterns = [
+    {"label": "PLAT", "pattern": "pa amb tomàquet"},
+    {"label": "PLAT", "pattern": "escudella i carn d'olla"},
+    {"label": "PLAT", "pattern": [{"LOWER": "crema"}, {"LOWER": "catalana"}]},
+    {"label": "ORG", "pattern": "Universitat Oberta de Catalunya"} # Afegim una a una categoria existent
+]
+
+ruler.add_patterns(patterns)
+
+# 4. Provem el sistema personalitzat
+text = "A la Universitat Oberta de Catalunya hem dinat escudella i carn d'olla i de postres crema catalana."
+doc = nlp(text)
+
+print(f"Anàlisi personalitzada:\n")
+for ent in doc.ents:
+    print(f"Entitat: {ent.text:<30} | Categoria: {ent.label_}")
+    
+# 5. Visualització gràfica (Genera un HTML amb colors per a cada entitat)
+html = displacy.render(doc, style="ent", jupyter=False)
+Path("ner_visualitzacio2.html").write_text(html, encoding="utf-8")
+
+print("\nS'ha generat 'ner_visualitzacio2.html'. Obre'l per veure les entitats amb colors!")
+```
+
+Si ara obrim l'arxiu ner_visualitzacio2.html veurem una cosa com aquesta:
+
+<img width="75%" alt="image"  src="https://github.com/user-attachments/assets/1485f8a5-6b6b-4b4f-b9a8-e01c2d04df1c" />
+
+
+Com has vist al codi, podem definir els patrons de dues maneres:
+
+* Text directe: "pa amb tomàquet" (busca la frase exacta).
+* Diccionaris de trets: [{"LOWER": "crema"}, {"LOWER": "catalana"}]. Això és molt potent perquè detectarà "Crema Catalana", "crema catalana" o "CREMA CATALANA" indistintament.
+
+Fixa't que 
+
+`ruler = nlp.add_pipe("entity_ruler", before="ner")`
+
+hem especificat `before="ner"`.
+
+Si posem el EntityRuler abans del ner estadístic, les nostres regles "guanyen". Si el model dubtava de si "Crema Catalana" era una persona o un lloc, la nostra regla de PLAT s'aplicarà primer i resoldrà el conflicte.
