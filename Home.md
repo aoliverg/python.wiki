@@ -24,6 +24,7 @@
 
 [11. Bases de dades](https://github.com/aoliverg/python/wiki/11.-Bases-de-dades)
 
+[12. Anàlisi del llenguatge amb spaCy](https://github.com/aoliverg/python/wiki/12.-An%C3%A0lisi-del-llenguatge-amb-spaCy)
 
 ## En castellano
 
@@ -41,6 +42,6 @@
 
 [10. Tratamiento de archivos XML con Python](https://github.com/aoliverg/python/wiki/10.-Tratamiento-de-archivos-XML-)
 
-[12. Anàlisi del llenguatge amb spaCy](https://github.com/aoliverg/python/wiki/12.-An%C3%A0lisi-del-llenguatge-amb-spaCy
+
 
 
