@@ -26,6 +26,8 @@
 
 [12. Anàlisi del llenguatge amb spaCy](https://github.com/aoliverg/python/wiki/12.-An%C3%A0lisi-del-llenguatge-amb-spaCy)
 
+[13. Python i intel·ligència artificial](https://github.com/aoliverg/python/wiki/13.-Python-i-intel%C2%B7lig%C3%A8ncia-artificial)
+
 ## En castellano
 
 [1. Introducción](https://github.com/aoliverg/python/wiki/1.-Introducci%C3%B3n)
