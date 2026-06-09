@@ -47,6 +47,22 @@ Path("ner_visualitzacio.html").write_text(html, encoding="utf-8")
 print("\nS'ha generat 'ner_visualitzacio.html'. Obre'l per veure les entitats amb colors!")
 ```
 
+Que ofereix la següent sortida per pantalla:
+
+```
+Anàlisi NER de: El president de la Generalitat de Catalunya, Salvador Illa, es va reunir a Barcelona 
+amb representants de la Unió Europea el passat 15 de març.
+
+Entitat                        | Categoria  | Explicació
+----------------------------------------------------------------------
+Generalitat de Catalunya       | ORG        | Companies, agencies, institutions, etc.
+Salvador Illa                  | PER        | Named person or family.
+Barcelona                      | LOC        | Non-GPE locations, mountain ranges, bodies of water
+Unió Europea                   | ORG        | Companies, agencies, institutions, etc.
+
+S'ha generat 'ner_visualitzacio.html'. Obre'l per veure les entitats amb colors!
+```
+
 Si obres l'arxiu html generat (ner_visualitzacio.html) veuràs una cosa com la següent.
 
 <img width="75%" alt="image" src="https://github.com/user-attachments/assets/0dabbad4-89d2-4ec6-bdf5-dd88064047de" />
