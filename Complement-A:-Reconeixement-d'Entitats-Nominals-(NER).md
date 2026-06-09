@@ -11,8 +11,8 @@ L'spaCy utilitza un model estadístic per predir les entitats. Aquestes es guard
 
 Programa d'exemple: Extracció d'Entitats
 
-Aquest programa analitza una frase amb diversos noms propis i ens en diu la categoria.
-Python
+Aquest programa analitza una frase amb diversos noms propis i ens en diu la categoria (programa-12.15-cat.py).
+
 
 ```
 import spacy
