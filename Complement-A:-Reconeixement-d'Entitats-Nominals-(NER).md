@@ -115,6 +115,18 @@ Path("ner_visualitzacio2.html").write_text(html, encoding="utf-8")
 print("\nS'ha generat 'ner_visualitzacio2.html'. Obre'l per veure les entitats amb colors!")
 ```
 
+Que ofereix la següent sortida per pantalla:
+
+```
+Anàlisi personalitzada:
+
+Entitat: Universitat Oberta de Catalunya | Categoria: ORG
+Entitat: escudella i carn d'olla        | Categoria: PLAT
+Entitat: crema catalana                 | Categoria: PLAT
+
+S'ha generat 'ner_visualitzacio2.html'. Obre'l per veure les entitats amb colors!
+```
+
 Si ara obrim l'arxiu ner_visualitzacio2.html veurem una cosa com aquesta:
 
 <img width="75%" alt="image"  src="https://github.com/user-attachments/assets/1485f8a5-6b6b-4b4f-b9a8-e01c2d04df1c" />
