@@ -5,8 +5,8 @@ El NER (Named Entity Recognition) es la tecnología que permite al ordenador ide
 
 spaCy utiliza un model estadístico para predecir las entidades. Estas se guardan en el atributo doc.ents. Cada entidad tiene:
 
-* ent.text: El texto original (ej: "Gobierno de España").
-* ent.label_: La categoría (ej: ORG).
+* `ent.text`: El texto original (ej: "Gobierno de España").
+* `ent.label_`: La categoría (ej: ORG).
 
 Programa de ejemplo: Extracción de Entidades
 
