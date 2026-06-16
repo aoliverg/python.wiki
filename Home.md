@@ -44,6 +44,8 @@
 
 [10. Tratamiento de archivos XML con Python](https://github.com/aoliverg/python/wiki/10.-Tratamiento-de-archivos-XML-)
 
+[12. Análisis del lenguaje con Spacy](https://github.com/aoliverg/python/wiki/12.-An%C3%A1lisis-del-lenguaje-con-Spacy)
+
 
 
 
