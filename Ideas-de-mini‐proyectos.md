@@ -1,5 +1,3 @@
-# Lista de posibles proyectos
-
 ### Propuesta 1. Modelos de creación de imágenes
 
 En la asignatura hemos trabajado con algunos modelos de generación de texto y traducción, pero algunos modelos son capaces de generar imágenes. Algunos de estos modelos son de tamaño pequeño y pueden funcionar en ordenadores incluso sin GPU.
