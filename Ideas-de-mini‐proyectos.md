@@ -8,6 +8,16 @@ En este proyecto os propongo explorar las posibilidades de creación de imágene
 
 En este fragmento de código se controla la seguridad en la creación de imágenes, para evitar la generación de imágenes poco adecuadas. Ahora mismo está en `None`, así que puede generar cualquier tipo de imagen. Podéis explorar cómo activar el control de imágenes y analizar cómo funciona, si genera falsos positivos, etc.
 
+No olvides instalar los requisitos:
+
+```
+torch
+difussers
+transformers
+accelerate
+peft
+```
+
 ```python
 pipe.safety_checker = None
 pipe.feature_extractor = None
@@ -15,7 +25,7 @@ pipe.feature_extractor = None
 
 A partir del ejemplo también podéis hacer un pequeño programa con interfaz visual.
 
-#### Programa de ejemplo:
+#### Programa de ejemplo (generadorImagenes.py):
 
 ```python
 import torch
@@ -27,10 +37,9 @@ adapter_id = "latent-consistency/lcm-lora-sdv1-5"
 pipe = AutoPipelineForText2Image.from_pretrained(model_id, torch_dtype=torch.float16, variant="fp16")
 pipe.scheduler = LCMScheduler.from_config(pipe.scheduler.config)
 
-# Si tienes GPU
-# pipe.to("cuda")
-# Si no tienes GPU
-pipe.to("cpu")
+pipe.to("cpu") #si no tienes GPU
+#pipe.to("cuda") #si tinenes GPU
+#pipe.to("mps") #para Mac con procesadores M
 
 pipe.safety_checker = None
 pipe.feature_extractor = None
@@ -65,7 +74,7 @@ En este proyecto, se utilizarán modelos de IA para identificar si un texto (un 
 Podéis explorar cómo las máquinas "entienden" las emociones humanas. Podéis analizar sesgos (por ejemplo, si el modelo se equivoca con el sarcasmo), comparar cómo funciona el modelo en catalán o castellano vs. inglés, o crear una herramienta que analice un archivo entero de comentarios y haga un gráfico resumen.
 
 #### Programa de ejemplo:
-Este código utiliza la librería `transformers` de HuggingFace, que es el estándar actual de la industria.
+Este código utiliza la librería `transformers` de HuggingFace, que es el estándar actual de la industria (analisisSentimientos.py).
 
 ```python
 from transformers import pipeline
