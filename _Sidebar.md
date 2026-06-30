@@ -44,6 +44,8 @@
 
 [12. Análisis del lenguaje con Spacy](https://github.com/aoliverg/python/wiki/12.-An%C3%A1lisis-del-lenguaje-con-Spacy)
 
+[Ideas de mini proyectos](https://github.com/aoliverg/python/wiki/Ideas-de-mini%E2%80%90proyectos)
+
 
 
 
