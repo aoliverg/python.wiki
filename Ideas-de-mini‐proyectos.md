@@ -377,6 +377,8 @@ En este proyecto, podéis crear una herramienta donde grabar con la voz o cargar
 #### 2. Programa de ejemplo:
 Para este proyecto es necesario instalar la librería oficial (requiere tener `ffmpeg` instalado en el sistema): `pip install openai-whisper`.
 
+No olvides instalar `openai-whisper`.
+
 ```python
 import whisper
 
