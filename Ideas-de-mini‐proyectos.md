@@ -52,7 +52,8 @@ print("Imagen generada y guardada correctamente")
 
 Este programa generaría una imagen parecida a esta:
 
-*(Imagen del amanecer/atardecer sobre el mar)*
+<img width="254" height="254" alt="image" src="https://github.com/user-attachments/assets/18d86b85-3de4-440c-a797-d8e071ad6ada" />
+
 
 ---
 
