@@ -46,6 +46,8 @@
 
 [13. Python e inteligencia artificial](https://github.com/aoliverg/python/wiki/13.-Python-e-inteligencia-artificial)
 
+[Ideas de mini. proyectos](https://github.com/aoliverg/python/wiki/Ideas-de-mini%E2%80%90proyectos)
+
 
 
 
