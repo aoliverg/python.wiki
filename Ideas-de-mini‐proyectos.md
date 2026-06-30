@@ -199,7 +199,9 @@ informacion_meteorologica(ciudad_usuario)
 En este proyecto, podéis crear un script capaz de realizar operaciones de "cirugía" documental. Utilizaremos la librería `PyPDF2` (es necesario instalarla con `pip install PyPDF2`).
 
 #### Programa de ejemplo:
-Este código contiene dos funciones muy potentes que trabajan con la noción de "lectura, selección y escritura".
+Este código contiene dos funciones muy potentes que trabajan con la noción de "lectura, selección y escritura". (manipularPDFs.ñy)
+
+No olvides instalar `PyPDF2`.
 
 ```python
 from PyPDF2 import PdfReader, PdfWriter
@@ -348,7 +350,8 @@ with stream:
 
 En la pantalla aparece una ventana como esta:
 
-*(Imagen de la interfaz con los dos gráficos: Onda en cian y Espectro en magenta)*
+<img width="1068" height="832" alt="image" src="https://github.com/user-attachments/assets/008145e6-270d-400c-b016-2fa46f0966b5" />
+
 
 #### Objetivos pedagógicos para el alumno:
 * **Instalación de dependencias:** Aprender a gestionar librerías externas como `sounddevice` (gestión de audio) y `numpy` (matemáticas de alto rendimiento).
@@ -399,7 +402,86 @@ with open("transcripcion.txt", "w", encoding="utf-8") as f:
     f.write(resultado['text'])
 ```
 
-Si no sabes qué archivo transcribir, encontrarás muchos en: `https://github.com/Softcatala/wikimedia-common-audio/tree/main/catalan`
+### Solución al error de certificación SSL `[SSL: CERTIFICATE_VERIFY_FAILED]`
+
+Este error ocurre porque la librería `whisper` intenta conectarse de manera segura a los servidores de OpenAI mediante protocolo HTTPS para descargar los archivos del modelo (como el modelo `"base"`). Si el entorno de Python de tu sistema operativo no tiene acceso a una lista actualizada de entidades certificadoras de confianza, bloqueará la descarga por seguridad.
+
+A continuación tienes los pasos para resolverlo en **Windows**, **Mac** y **Linux**, además de una **solución universal** integrada directamente en el código.
+
+---
+
+## 🍏 Solución en macOS
+
+Si instalas Python en Mac utilizando el paquete oficial `.pkg` de su página web, los certificados de seguridad del sistema no se instalan por defecto de manera automática para evitar conflictos de permisos.
+
+### Método directo:
+1. Abre la **Terminal** de tu Mac.
+2. Ejecuta el comando correspondiente a tu versión de Python (en tu caso, la 3.12):
+   ```bash
+   /Applications/Python\ 3.12/Install\ Certificates.command
+   ```
+   *Esto abrirá una pequeña ventana de comandos en segundo plano que descargará el paquete de certificados necesarios (`certifi`) y configurará los enlaces automáticamente.*
+
+---
+
+### Solución en Windows
+
+En Windows, este problema suele darse de forma habitual si estás detrás de un cortafuegos (firewall), una VPN o un antivirus corporativo que inspecciona y filtra el tráfico de red cifrado.
+
+### Opción 1: Actualizar `certifi` mediante Pip
+Con tu entorno virtual activo en la consola (PowerShell o CMD), fuerza la actualización de la librería de Python encargada de la gestión de certificados de confianza:
+```cmd
+python -m pip install --upgrade certifi
+```
+
+### Opción 2: Configuración del Antivirus
+Si utilizas suites de seguridad como Kaspersky, Avast, AVG o Windows Defender con protección de red estricta, intenta desactivar temporalmente el "Análisis de conexiones cifradas / HTTPS" o añade una exclusión para Python en tu configuración. Si esto no es viable, recurre a la **Solución Universal**.
+
+---
+
+### Solución en Linux (Ubuntu / Debian / Fedora)
+
+En los entornos Linux, Python no gestiona sus propios certificados independientes, sino que delega la confianza en el almacén central de certificados del propio sistema operativo. Si experimentas este error, significa que los paquetes de seguridad de tu distribución necesitan actualizarse.
+
+### En distribuciones basadas en Debian/Ubuntu:
+Abre tu terminal y reinstala el paquete de certificados raíz utilizando el gestor `apt`:
+```bash
+sudo apt-get update
+sudo apt-get install --reinstall ca-certificates
+```
+
+### En distribuciones basadas en Fedora/RHEL:
+```bash
+sudo dnf reinstall ca-certificates
+```
+
+---
+
+### Solución Universal (Válida para cualquier Sistema Operativo)
+
+Si estás compartiendo este código con alumnos que utilizan ordenadores diferentes (donde no puedes controlar sus permisos de administrador), o si las soluciones de red del sistema operativo fallan debido a restricciones de la red local, puedes **desactivar la verificación de certificados directamente desde el script**.
+
+Solo debes añadir las siguientes líneas de código justo al principio de tu archivo `transcripcionAudio.py`:
+
+```python
+import ssl
+import urllib.request
+
+# Desactivar de forma global la verificación de certificados SSL de urllib
+ssl._create_default_https_context = ssl._create_unverified_context
+
+# --- AQUÍ EN ADELANTE SIGUE TU CÓDIGO ORIGINAL ---
+import whisper
+
+print("Cargando el modelo de lenguaje...")
+model = whisper.load_model("base")
+
+# ... resto del script
+```
+
+> **Consejo pedagógico:** Esta solución modificando el entorno contextual de `urllib` es la más recomendada en talleres prácticos o aulas de docencia, ya que garantiza que el script de los alumnos funcione inmediatamente sin tener que solucionar problemas de configuración de red individuales en cada equipo.
+
+Si no sabes qué archivo transcribir, encontrarás muchos en: `https://commons.wikimedia.org/wiki/Category:Audio_files_in_Spanish`
 
 #### Conceptos importantes:
 * **IA Local vs Cloud:** Entenderéis que no es necesario enviar datos a Google o OpenAI para procesar voz; vuestro propio ordenador puede "pensar" si tiene el modelo instalado.
