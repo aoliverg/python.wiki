@@ -74,7 +74,12 @@ En este proyecto, se utilizarán modelos de IA para identificar si un texto (un 
 Podéis explorar cómo las máquinas "entienden" las emociones humanas. Podéis analizar sesgos (por ejemplo, si el modelo se equivoca con el sarcasmo), comparar cómo funciona el modelo en catalán o castellano vs. inglés, o crear una herramienta que analice un archivo entero de comentarios y haga un gráfico resumen.
 
 #### Programa de ejemplo:
-Este código utiliza la librería `transformers` de HuggingFace, que es el estándar actual de la industria (analisisSentimientos.py).
+Este código utiliza la librería `transformers` de HuggingFace, que es el estándar actual de la industria (analisisSentimientos.py). No olvides instalar los prerequisitos:
+
+```
+transformers
+torch
+```
 
 ```python
 from transformers import pipeline
@@ -117,7 +122,13 @@ En este proyecto, podéis crear una herramienta que conecta Python con el mundo 
 Aprender a trabajar con APIs (cómo pedir datos a internet), gestionar el formato JSON (cómo se transmite la información) y utilizar bucles y objetos de fecha para organizar la información.
 
 #### Programa de ejemplo:
-Este script busca una ciudad, muestra la temperatura actual y después imprime la previsión de los próximos 7 días.
+Este script busca una ciudad, muestra la temperatura actual y después imprime la previsión de los próximos 7 días (prediccionMeteorologica.py).
+
+Los prerequisitos son:
+
+```
+requests
+```
 
 ```python
 import requests
@@ -125,7 +136,8 @@ from datetime import datetime
 
 def informacion_meteorologica(ciudad):
     # 1. GEOLOCALIZACIÓN: Convertimos el nombre de la ciudad en coordenadas
-    url_geo = f"[https://geocoding-api.open-meteo.com/v1/search?name=](https://geocoding-api.open-meteo.com/v1/search?name=){ciudad}&count=1&language=es"
+    # S'han eliminat els claudàtors i enllaços duplicats del Markdown
+    url_geo = f"https://geocoding-api.open-meteo.com/v1/search?name={ciudad}&count=1&language=es"
     geo_res = requests.get(url_geo).json()
 
     if not geo_res.get('results'):
@@ -136,7 +148,7 @@ def informacion_meteorologica(ciudad):
     nom = geo_res['results'][0]['name']
 
     # 2. CONSULTA DEL TIEMPO: Actual y previsión de 7 días
-    url_tiempo = f"[https://api.open-meteo.com/v1/forecast?latitude=](https://api.open-meteo.com/v1/forecast?latitude=){lat}&longitude={lon}&current_weather=true&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto"
+    url_tiempo = f"https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&current_weather=true&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto"
     res = requests.get(url_tiempo).json()
 
     # Datos actuales
