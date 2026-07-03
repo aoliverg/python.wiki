@@ -6,7 +6,7 @@ A pesar de su facilidad de uso, es importante tener en cuenta algunos detalles t
 
 ---
 
-### 💡 Ejemplo rápido de uso
+### Ejemplo rápido de uso
 
 Si quieres probarlo, los comandos básicos en tu terminal son muy directos:
 
