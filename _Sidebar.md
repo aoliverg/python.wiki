@@ -40,7 +40,7 @@
 
 [9. Tratamiento de formatos](https://github.com/aoliverg/python/wiki/9.-Tratamiento-de-formatos)
 
-[10. Tratamiento de archivos XML con Python](https://github.com/aoliverg/python/wiki/10.-Tratamiento-de-archivos-XML-)
+[10. Tratamiento de archivos XML con Python](https://github.com/aoliverg/python/wiki/10.-Tratamiento-de-archivos-XML-con-Python)
 
 [12. Análisis del lenguaje con Spacy](https://github.com/aoliverg/python/wiki/12.-An%C3%A1lisis-del-lenguaje-con-Spacy)
 
