@@ -26,6 +26,8 @@
 
 [13. Python i intel·ligència artificial](https://github.com/aoliverg/python/wiki/13.-Python-i-intel%C2%B7lig%C3%A8ncia-artificial)
 
+[Idees de mini-projectes](https://github.com/aoliverg/python/wiki/Idees-de-mini%E2%80%90projectes)
+
 ## En castellano
 
 [1. Introducción](https://github.com/aoliverg/python/wiki/1.-Introducci%C3%B3n)
