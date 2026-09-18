@@ -44,7 +44,7 @@
 
 [12. Análisis del lenguaje con Spacy](https://github.com/aoliverg/python/wiki/12.-An%C3%A1lisis-del-lenguaje-con-Spacy)
 
-[13. 13. Python e inteligencia artificial](https://github.com/aoliverg/python/wiki/13.-Python-e-inteligencia-artificial)
+[13. Python e inteligencia artificial](https://github.com/aoliverg/python/wiki/13.-Python-e-inteligencia-artificial)
 
 [Ideas de mini proyectos](https://github.com/aoliverg/python/wiki/Ideas-de-mini%E2%80%90proyectos)
 
